@@ -1,0 +1,34 @@
+<svg viewBox="0 0 1000 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_28_2)">
+<rect width="1000" height="1000" fill="none"/>
+<circle cx="500" cy="500" r="500" fill="url(#paint0_linear_28_2)"/>
+<rect x="231" y="152" width="85" height="80" rx="10" fill="white"/>
+<rect x="231" y="259" width="85" height="80" rx="10" fill="white"/>
+<rect x="685" y="152" width="85" height="80" rx="10" fill="white"/>
+<rect x="685" y="259" width="85" height="80" rx="10" fill="white"/>
+<rect x="571" y="152" width="85" height="80" rx="10" fill="white"/>
+<rect x="571" y="259" width="85" height="80" rx="10" fill="white"/>
+<rect x="458" y="152" width="85" height="80" rx="10" fill="white"/>
+<rect x="458" y="259" width="85" height="80" rx="10" fill="white"/>
+<rect x="344" y="152" width="85" height="80" rx="10" fill="white"/>
+<rect x="344" y="259" width="85" height="80" rx="10" fill="white"/>
+<circle cx="406" cy="759" r="15" fill="white"/>
+<rect x="443" y="746" width="164" height="26" rx="7" fill="white"/>
+<circle cx="406" cy="645" r="15" fill="white"/>
+<rect x="443" y="632" width="164" height="26" rx="7" fill="white"/>
+<circle cx="406" cy="817" r="15" fill="white"/>
+<rect x="443" y="804" width="164" height="26" rx="7" fill="white"/>
+<circle cx="406" cy="702" r="15" fill="white"/>
+<rect x="443" y="689" width="164" height="26" rx="7" fill="white"/>
+<path d="M461.5 401C456.3 392.6 445.333 379.833 440 374.5L438 372.5H466L495.5 372.5C498.5 372.5 498.5 374 500.5 377.5C501.394 379.065 502.5 380.5 504.5 383.5C506.5 386.5 510.5 393 511.5 396C512.5 399 516.5 409.5 519.5 417C522.5 424.5 524 436.5 525 439.5C526 442.5 527.5 462 527.5 472C527.5 482 527.5 486.5 527.5 491.5C527.5 494 547.5 492.5 560.5 492.5C573.5 492.5 580.5 490 575.5 498L551 538.5C540 556.5 517.691 593.272 515 597.5C511.5 603 509 607 506 611C503.03 614.96 500 608 497.5 604C495 600 461.5 546 456.5 538.5C451.5 531 433 499.5 432.5 495C432 490.5 439 492.5 444 492.5H473.5C483 492.5 479.5 490.5 479.5 476C479.5 466.487 480 455 479.5 446.5C479 438 476 432 473.5 424.5C471 417 468 411.5 461.5 401Z" fill="white"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_28_2" x1="161" y1="163" x2="832.5" y2="848.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF8000"/>
+<stop offset="1" stop-color="#6600CD"/>
+</linearGradient>
+<clipPath id="clip0_28_2">
+<rect width="1000" height="1000" fill="white"/>
+</clipPath>
+</defs>
+</svg>
